@@ -1,27 +1,5 @@
 [
   {
-    "id": "c49ee132497745e3",
-    "title": "Ayudante/a de Realización-Regidor/a (TVPC 009/26) - Televisión Pública de Canarias, S.A. / Sant[...]",
-    "company": "Rtvc",
-    "brand_name": "RTVC",
-    "brand_tier": "priority",
-    "category": "audiovisual",
-    "category_label": "Comunicación audiovisual",
-    "city": "Santa Cruz de Tenerife",
-    "city_match": "exact",
-    "location_raw": "Santa Cruz de Tenerife",
-    "contract_type": "unknown",
-    "salary_raw": null,
-    "source": "jooble",
-    "url": "https://es.jooble.org/jdp/2466630280910679131",
-    "posted_date": "2026-11-29T00:00:00.0000000",
-    "first_seen_at": "2026-11-19T17:10:56+00:00",
-    "last_seen_at": "2026-11-30T20:57:55+00:00",
-    "missed_runs": 3,
-    "score": 82,
-    "is_new": false
-  },
-  {
     "id": "ff6c8632b204074a",
     "title": "Redactor/a de Deportes",
     "company": "Doméstiko.com",
@@ -38,7 +16,7 @@
     "url": "https://es.jooble.org/jdp/2556303188720863094",
     "posted_date": "2026-09-15T00:00:00.0000000",
     "first_seen_at": "2026-09-16T13:15:58+00:00",
-    "last_seen_at": "2026-12-02T12:47:45+00:00",
+    "last_seen_at": "2026-12-03T09:58:29+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
@@ -60,7 +38,7 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-02T12:47:45+00:00",
+    "last_seen_at": "2026-12-03T09:58:29+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
