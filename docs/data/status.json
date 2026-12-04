@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:43:11+00:00",
+  "generated_at": "2026-12-04T22:15:12+00:00",
   "sources": {
     "jooble": {
       "ok": true,
@@ -20,7 +20,7 @@
     },
     "mango": {
       "ok": true,
-      "count": 15
+      "count": 0
     },
     "rtvc": {
       "ok": true,
@@ -38,5 +38,5 @@
     }
   ],
   "total_jobs": 12,
-  "new_jobs": 10
+  "new_jobs": 0
 }
