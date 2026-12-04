@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:57:54+00:00",
+  "generated_at": "2026-12-04T16:43:11+00:00",
   "sources": {
     "jooble": {
       "ok": true,
@@ -20,7 +20,7 @@
     },
     "mango": {
       "ok": true,
-      "count": 0
+      "count": 15
     },
     "rtvc": {
       "ok": true,
@@ -37,6 +37,6 @@
       "label": "Comunicación audiovisual"
     }
   ],
-  "total_jobs": 2,
-  "new_jobs": 0
+  "total_jobs": 12,
+  "new_jobs": 10
 }
