@@ -17,9 +17,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 110,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "6e82a5b3940d154e",
@@ -39,9 +39,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "eee9a20153926127",
@@ -61,9 +61,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "50df1701beab8fb2",
@@ -83,9 +83,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "d202d0fcddb40ad3",
@@ -105,9 +105,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "62c39a4d3bc8a140",
@@ -127,9 +127,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "5f2c52161a12d8d5",
@@ -149,9 +149,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3b2fc5771f306df6",
@@ -171,9 +171,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "2b3ea55c5cfe912b",
@@ -193,9 +193,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "f05cf52950f48a1a",
@@ -215,9 +215,9 @@
     "posted_date": null,
     "first_seen_at": "2026-12-08T20:09:14+00:00",
     "last_seen_at": "2026-12-08T20:09:14+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 93,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3d9195365fda1da0",
@@ -236,9 +236,9 @@
     "url": "https://es.jooble.org/jdp/-6042409466732930571",
     "posted_date": "2026-12-08T00:00:00.0000000",
     "first_seen_at": "2026-12-07T21:32:48+00:00",
-    "last_seen_at": "2026-12-08T20:07:20+00:00",
+    "last_seen_at": "2026-12-09T01:05:14+00:00",
     "missed_runs": 0,
-    "score": 84,
+    "score": 83,
     "is_new": false
   },
   {
@@ -258,9 +258,9 @@
     "url": "https://es.jooble.org/jdp/-1229738928994904417",
     "posted_date": "2026-12-04T00:00:00.0000000",
     "first_seen_at": "2026-12-07T21:32:48+00:00",
-    "last_seen_at": "2026-12-08T20:07:20+00:00",
+    "last_seen_at": "2026-12-09T01:05:14+00:00",
     "missed_runs": 0,
-    "score": 78,
+    "score": 77,
     "is_new": false
   },
   {
@@ -280,7 +280,7 @@
     "url": "https://es.jooble.org/jdp/2556303188720863094",
     "posted_date": "2026-09-15T00:00:00.0000000",
     "first_seen_at": "2026-09-16T13:15:58+00:00",
-    "last_seen_at": "2026-12-08T20:07:20+00:00",
+    "last_seen_at": "2026-12-09T01:05:14+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
@@ -302,7 +302,7 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-08T20:07:20+00:00",
+    "last_seen_at": "2026-12-09T01:05:14+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
