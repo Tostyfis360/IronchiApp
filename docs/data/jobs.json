@@ -16,9 +16,9 @@
     "url": "https://es.jooble.org/jdp/-1229738928994904417",
     "posted_date": "2026-12-14T00:00:00.0000000",
     "first_seen_at": "2026-12-07T21:32:48+00:00",
-    "last_seen_at": "2026-12-15T11:46:35+00:00",
+    "last_seen_at": "2026-12-16T03:33:50+00:00",
     "missed_runs": 0,
-    "score": 83,
+    "score": 82,
     "is_new": false
   },
   {
@@ -38,9 +38,9 @@
     "url": "https://es.jooble.org/jdp/-6042409466732930571",
     "posted_date": "2026-12-13T00:00:00.0000000",
     "first_seen_at": "2026-12-07T21:32:48+00:00",
-    "last_seen_at": "2026-12-15T11:46:35+00:00",
+    "last_seen_at": "2026-12-16T03:33:50+00:00",
     "missed_runs": 0,
-    "score": 81,
+    "score": 80,
     "is_new": false
   },
   {
@@ -60,30 +60,8 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-15T11:46:35+00:00",
+    "last_seen_at": "2026-12-16T03:33:50+00:00",
     "missed_runs": 0,
-    "score": 30,
-    "is_new": false
-  },
-  {
-    "id": "ff6c8632b204074a",
-    "title": "Redactor/a de Deportes",
-    "company": "Doméstiko.com",
-    "brand_name": null,
-    "brand_tier": "normal",
-    "category": "audiovisual",
-    "category_label": "Comunicación audiovisual",
-    "city": "Santa Cruz de Tenerife",
-    "city_match": "exact",
-    "location_raw": "Santa Cruz de Tenerife",
-    "contract_type": "unknown",
-    "salary_raw": null,
-    "source": "jooble",
-    "url": "https://es.jooble.org/jdp/2556303188720863094",
-    "posted_date": "2026-09-15T00:00:00.0000000",
-    "first_seen_at": "2026-09-16T13:15:58+00:00",
-    "last_seen_at": "2026-12-13T23:35:37+00:00",
-    "missed_runs": 3,
     "score": 30,
     "is_new": false
   }
