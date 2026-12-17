@@ -1,5 +1,27 @@
 [
   {
+    "id": "b395b223c670d57b",
+    "title": "Project Manager Obras",
+    "company": "El Corte Inglés",
+    "brand_name": "El Corte Inglés",
+    "brand_tier": "priority",
+    "category": "moda",
+    "category_label": "Moda y retail",
+    "city": "Santa Cruz de Tenerife",
+    "city_match": "exact",
+    "location_raw": "Santa Cruz de Tenerife",
+    "contract_type": "unknown",
+    "salary_raw": null,
+    "source": "jooble",
+    "url": "https://es.jooble.org/jdp/-4183488116569119117",
+    "posted_date": "2026-12-16T00:00:00.0000000",
+    "first_seen_at": "2026-12-17T14:56:47+00:00",
+    "last_seen_at": "2026-12-17T14:56:47+00:00",
+    "missed_runs": 0,
+    "score": 83,
+    "is_new": true
+  },
+  {
     "id": "ff758c1b8b052113",
     "title": "Operador/a de Cámara ENG (TVPC 004/26) - Televisión Pública de Canarias, S.a. / Santa Cruz de T[...]",
     "company": "Rtvc",
@@ -16,9 +38,9 @@
     "url": "https://es.jooble.org/jdp/-1229738928994904417",
     "posted_date": "2026-12-14T00:00:00.0000000",
     "first_seen_at": "2026-12-07T21:32:48+00:00",
-    "last_seen_at": "2026-12-16T22:27:03+00:00",
+    "last_seen_at": "2026-12-17T14:56:47+00:00",
     "missed_runs": 0,
-    "score": 81,
+    "score": 80,
     "is_new": false
   },
   {
@@ -38,9 +60,9 @@
     "url": "https://es.jooble.org/jdp/-6042409466732930571",
     "posted_date": "2026-12-13T00:00:00.0000000",
     "first_seen_at": "2026-12-07T21:32:48+00:00",
-    "last_seen_at": "2026-12-16T22:27:03+00:00",
+    "last_seen_at": "2026-12-17T14:56:47+00:00",
     "missed_runs": 0,
-    "score": 79,
+    "score": 78,
     "is_new": false
   },
   {
@@ -60,7 +82,7 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-16T22:27:03+00:00",
+    "last_seen_at": "2026-12-17T14:56:47+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
