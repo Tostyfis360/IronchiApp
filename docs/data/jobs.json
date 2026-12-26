@@ -16,9 +16,9 @@
     "url": "https://es.jooble.org/jdp/-1229738928994904417",
     "posted_date": "2026-12-24T00:00:00.0000000",
     "first_seen_at": "2026-12-24T15:31:24+00:00",
-    "last_seen_at": "2026-12-25T20:20:31+00:00",
+    "last_seen_at": "2026-12-26T14:45:57+00:00",
     "missed_runs": 0,
-    "score": 82,
+    "score": 81,
     "is_new": false
   },
   {
@@ -38,9 +38,9 @@
     "url": "https://es.jooble.org/jdp/-6042409466732930571",
     "posted_date": "2026-12-23T00:00:00.0000000",
     "first_seen_at": "2026-12-24T15:31:24+00:00",
-    "last_seen_at": "2026-12-25T20:20:31+00:00",
+    "last_seen_at": "2026-12-26T14:45:57+00:00",
     "missed_runs": 0,
-    "score": 81,
+    "score": 80,
     "is_new": false
   },
   {
@@ -60,10 +60,32 @@
     "url": "https://es.jooble.org/jdp/-301504177121838665",
     "posted_date": "2026-12-22T00:00:00.0000000",
     "first_seen_at": "2026-12-23T15:37:26+00:00",
-    "last_seen_at": "2026-12-25T20:20:31+00:00",
+    "last_seen_at": "2026-12-26T14:45:57+00:00",
     "missed_runs": 0,
-    "score": 79,
+    "score": 78,
     "is_new": false
+  },
+  {
+    "id": "6876041861eed3a2",
+    "title": "Técnico/a de Iluminación - Operador/a de CCU",
+    "company": "Doméstiko.com",
+    "brand_name": null,
+    "brand_tier": "normal",
+    "category": "audiovisual",
+    "category_label": "Comunicación audiovisual",
+    "city": "Santa Cruz de Tenerife",
+    "city_match": "exact",
+    "location_raw": "Santa Cruz de Tenerife",
+    "contract_type": "unknown",
+    "salary_raw": "1127.79 €/mensuales",
+    "source": "jooble",
+    "url": "https://es.jooble.org/jdp/-2072041780882928403",
+    "posted_date": "2026-12-25T00:00:00.0000000",
+    "first_seen_at": "2026-12-26T14:45:57+00:00",
+    "last_seen_at": "2026-12-26T14:45:57+00:00",
+    "missed_runs": 0,
+    "score": 43,
+    "is_new": true
   },
   {
     "id": "5180296b37423b18",
@@ -82,7 +104,7 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-25T20:20:31+00:00",
+    "last_seen_at": "2026-12-26T14:45:57+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
