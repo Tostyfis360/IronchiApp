@@ -16,9 +16,9 @@
     "url": "https://es.jooble.org/jdp/-1229738928994904417",
     "posted_date": "2026-12-29T00:00:00.0000000",
     "first_seen_at": "2026-12-24T15:31:24+00:00",
-    "last_seen_at": "2026-12-30T15:53:29+00:00",
+    "last_seen_at": "2026-12-30T20:58:51+00:00",
     "missed_runs": 0,
-    "score": 83,
+    "score": 82,
     "is_new": false
   },
   {
@@ -38,7 +38,7 @@
     "url": "https://es.jooble.org/jdp/-6042409466732930571",
     "posted_date": "2026-12-28T00:00:00.0000000",
     "first_seen_at": "2026-12-24T15:31:24+00:00",
-    "last_seen_at": "2026-12-30T15:53:29+00:00",
+    "last_seen_at": "2026-12-30T20:58:51+00:00",
     "missed_runs": 0,
     "score": 81,
     "is_new": false
@@ -61,7 +61,7 @@
     "posted_date": "2026-12-22T00:00:00.0000000",
     "first_seen_at": "2026-12-23T15:37:26+00:00",
     "last_seen_at": "2026-12-29T21:40:00+00:00",
-    "missed_runs": 1,
+    "missed_runs": 2,
     "score": 73,
     "is_new": false
   },
@@ -82,10 +82,10 @@
     "url": "https://es.jooble.org/jdp/-6526820187485425595",
     "posted_date": "2026-12-22T00:00:00.0000000",
     "first_seen_at": "2026-12-30T15:53:29+00:00",
-    "last_seen_at": "2026-12-30T15:53:29+00:00",
+    "last_seen_at": "2026-12-30T20:58:51+00:00",
     "missed_runs": 0,
     "score": 72,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "6876041861eed3a2",
@@ -104,9 +104,9 @@
     "url": "https://es.jooble.org/jdp/-2072041780882928403",
     "posted_date": "2026-12-25T00:00:00.0000000",
     "first_seen_at": "2026-12-26T14:45:57+00:00",
-    "last_seen_at": "2026-12-30T15:53:29+00:00",
+    "last_seen_at": "2026-12-30T20:58:51+00:00",
     "missed_runs": 0,
-    "score": 37,
+    "score": 36,
     "is_new": false
   },
   {
@@ -126,7 +126,7 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-30T15:53:29+00:00",
+    "last_seen_at": "2026-12-30T20:58:51+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
