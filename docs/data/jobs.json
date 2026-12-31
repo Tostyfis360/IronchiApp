@@ -17,9 +17,31 @@
     "posted_date": "2026-12-29T00:00:00.0000000",
     "first_seen_at": "2026-12-24T15:31:24+00:00",
     "last_seen_at": "2026-12-30T20:58:51+00:00",
-    "missed_runs": 1,
+    "missed_runs": 2,
     "score": 82,
     "is_new": false
+  },
+  {
+    "id": "2a8b95d857f3c3d6",
+    "title": "Operador/a de Cámara ENG (TVP 007/26) - Televisión Pública de Canarias, S.A./ Santa Cruz de Tenerife",
+    "company": "Rtvc",
+    "brand_name": "RTVC",
+    "brand_tier": "priority",
+    "category": "audiovisual",
+    "category_label": "Comunicación audiovisual",
+    "city": "Santa Cruz de Tenerife",
+    "city_match": "exact",
+    "location_raw": "Santa Cruz de Tenerife",
+    "contract_type": "unknown",
+    "salary_raw": null,
+    "source": "jooble",
+    "url": "https://es.jooble.org/jdp/-8351840323905902052",
+    "posted_date": "2026-12-29T00:00:00.0000000",
+    "first_seen_at": "2026-12-31T21:08:29+00:00",
+    "last_seen_at": "2026-12-31T21:08:29+00:00",
+    "missed_runs": 0,
+    "score": 81,
+    "is_new": true
   },
   {
     "id": "c49ee132497745e3",
@@ -38,10 +60,10 @@
     "url": "https://es.jooble.org/jdp/2466630280910679131",
     "posted_date": "2026-12-29T00:00:00.0000000",
     "first_seen_at": "2026-12-31T16:06:21+00:00",
-    "last_seen_at": "2026-12-31T16:06:21+00:00",
+    "last_seen_at": "2026-12-31T21:08:29+00:00",
     "missed_runs": 0,
     "score": 81,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3d9195365fda1da0",
@@ -60,7 +82,7 @@
     "url": "https://es.jooble.org/jdp/-6042409466732930571",
     "posted_date": "2026-12-28T00:00:00.0000000",
     "first_seen_at": "2026-12-24T15:31:24+00:00",
-    "last_seen_at": "2026-12-31T16:06:21+00:00",
+    "last_seen_at": "2026-12-31T21:08:29+00:00",
     "missed_runs": 0,
     "score": 79,
     "is_new": false
@@ -82,10 +104,10 @@
     "url": "https://es.jooble.org/jdp/1530320274706621650",
     "posted_date": "2026-12-27T00:00:00.0000000",
     "first_seen_at": "2026-12-31T16:06:21+00:00",
-    "last_seen_at": "2026-12-31T16:06:21+00:00",
+    "last_seen_at": "2026-12-31T21:08:29+00:00",
     "missed_runs": 0,
     "score": 78,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "3150cdbdf5c5d720",
@@ -105,30 +127,8 @@
     "posted_date": "2026-12-27T00:00:00.0000000",
     "first_seen_at": "2026-12-31T16:06:21+00:00",
     "last_seen_at": "2026-12-31T16:06:21+00:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "score": 78,
-    "is_new": true
-  },
-  {
-    "id": "fa39111dd8d4349d",
-    "title": "Ayudante de Realización y Regidor/a — Prácticas Formativas",
-    "company": "Rtvc",
-    "brand_name": "RTVC",
-    "brand_tier": "priority",
-    "category": "audiovisual",
-    "category_label": "Comunicación audiovisual",
-    "city": "Santa Cruz de Tenerife",
-    "city_match": "exact",
-    "location_raw": "Santa Cruz de Tenerife",
-    "contract_type": "unknown",
-    "salary_raw": null,
-    "source": "jooble",
-    "url": "https://es.jooble.org/jdp/-301504177121838665",
-    "posted_date": "2026-12-22T00:00:00.0000000",
-    "first_seen_at": "2026-12-23T15:37:26+00:00",
-    "last_seen_at": "2026-12-29T21:40:00+00:00",
-    "missed_runs": 3,
-    "score": 73,
     "is_new": false
   },
   {
@@ -149,7 +149,7 @@
     "posted_date": "2026-12-22T00:00:00.0000000",
     "first_seen_at": "2026-12-30T15:53:29+00:00",
     "last_seen_at": "2026-12-30T20:58:51+00:00",
-    "missed_runs": 1,
+    "missed_runs": 2,
     "score": 72,
     "is_new": false
   },
@@ -170,7 +170,7 @@
     "url": "https://es.jooble.org/jdp/-2072041780882928403",
     "posted_date": "2026-12-25T00:00:00.0000000",
     "first_seen_at": "2026-12-26T14:45:57+00:00",
-    "last_seen_at": "2026-12-31T16:06:21+00:00",
+    "last_seen_at": "2026-12-31T21:08:29+00:00",
     "missed_runs": 0,
     "score": 35,
     "is_new": false
@@ -192,7 +192,7 @@
     "url": "https://es.jooble.org/jdp/7470579037432435997",
     "posted_date": "2026-11-09T00:00:00.0000000",
     "first_seen_at": "2026-11-10T16:15:16+00:00",
-    "last_seen_at": "2026-12-31T16:06:21+00:00",
+    "last_seen_at": "2026-12-31T21:08:29+00:00",
     "missed_runs": 0,
     "score": 30,
     "is_new": false
